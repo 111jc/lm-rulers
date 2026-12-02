@@ -1,0 +1,4 @@
+Replaying odd bounds
+odd: all 1,576 band upper bounds and margins verified
+odd: all three lines verified; last positive crossing (0 = none) [3, 4, 7]
+odd: literal counts near the three lines at h=237 [629, 867, 158, 706, 631, 237, 266, 819, 347]

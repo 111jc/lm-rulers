@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this proof and reproduction package, please cite the accompanying manuscript using the preferred citation below."
+type: software
+license: MIT
+title: "Minimum diameters of reflection-symmetric linear-multiplicity rulers — proof and reproduction package"
+version: "1.0-r1"
+authors:
+  - family-names: "Liang"
+    given-names: "Jiacong"
+preferred-citation:
+  type: unpublished
+  license: CC-BY-4.0
+  title: "Minimum diameters of reflection-symmetric linear-multiplicity rulers"
+  authors:
+    - family-names: "Liang"
+      given-names: "Jiacong"
+  year: 2026
+  version: "1.0-r1"
+  notes: "Author-review manuscript. Chinese author name: 梁家聪. 反射对称线性重数标尺的最小直径"

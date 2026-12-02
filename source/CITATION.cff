@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "请引用公开时的版本 DOI，并保留作者、题名和版本号。"
+title: "反射对称线性重数标尺的最小直径"
+authors:
+  - family-names: "梁"
+    given-names: "家聪"
+version: "1.0.0"
+type: software
+preferred-citation:
+  type: unpublished
+  title: "反射对称线性重数标尺的最小直径"
+  authors:
+    - family-names: "梁"
+      given-names: "家聪"
+  year: 2026
+  version: "1.0"

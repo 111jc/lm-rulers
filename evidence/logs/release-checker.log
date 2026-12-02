@@ -1,0 +1,13 @@
+99 half-words, 198 symmetric rulers, 5002 consecutive exact values.
+S(1) = 0
+S(2) = 2
+S(3) = 6
+S(4) = 8
+S(5) = 14
+S(6) = 16
+S(7) = 24
+S(10) = 36
+S(100) = 1066
+S(1000) = 31236
+S(5001) = 340850
+S(5002) = 340852

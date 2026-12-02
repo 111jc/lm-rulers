@@ -1,0 +1,39 @@
+[0.0s] odd: compiling events
+[0.3s] odd: normalizing 19848 rows and 144439 points
+[1.1s] odd: indexing bands; 3 heavy lines below slope 9
+[1.5s] saved odd-band-151, 128 completed units
+[1.6s] saved odd-band-279, 256 completed units
+[1.7s] saved odd-band-407, 384 completed units
+[1.8s] saved odd-band-535, 512 completed units
+[2.0s] saved odd-band-663, 640 completed units
+[2.2s] saved odd-band-791, 768 completed units
+[2.5s] saved odd-band-919, 896 completed units
+[2.8s] saved odd-band-1047, 1024 completed units
+[3.1s] saved odd-band-1175, 1152 completed units
+[3.5s] saved odd-band-1303, 1280 completed units
+[3.8s] saved odd-band-1431, 1408 completed units
+[4.2s] saved odd-band-1559, 1536 completed units
+[4.4s] saved odd-line-4-2, 1577 completed units
+[4.4s] saved odd-line-6-3, 1578 completed units
+[4.4s] saved odd-line-8-4, 1579 completed units
+[4.4s] odd: unproved bands [], lines []
+[4.4s] even: compiling events
+[4.8s] even: normalizing 20152 rows and 142843 points
+[5.5s] even: indexing bands; 3 heavy lines below slope 9
+[6.0s] saved even-band-151, 128 completed units
+[6.0s] saved even-band-279, 256 completed units
+[6.1s] saved even-band-407, 384 completed units
+[6.2s] saved even-band-535, 512 completed units
+[6.4s] saved even-band-663, 640 completed units
+[6.6s] saved even-band-791, 768 completed units
+[6.8s] saved even-band-919, 896 completed units
+[7.0s] saved even-band-1047, 1024 completed units
+[7.2s] saved even-band-1175, 1152 completed units
+[7.5s] saved even-band-1303, 1280 completed units
+[7.9s] saved even-band-1431, 1408 completed units
+[8.3s] saved even-band-1559, 1536 completed units
+[8.5s] saved even-line-4-4, 1577 completed units
+[8.5s] saved even-line-6-6, 1578 completed units
+[8.5s] saved even-line-8-8, 1579 completed units
+[8.6s] even: unproved bands [], lines []
+Both schedules certified at h >= 151, 3h < d < 200h.

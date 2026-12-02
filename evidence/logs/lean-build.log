@@ -1,0 +1,29 @@
+✔ [2/20] Built Rulers.Theory
+✔ [3/20] Built Rulers.Checker
+✔ [4/20] Built Rulers.Symmetry
+✔ [5/20] Built Rulers.Geometry
+✔ [6/20] Built Rulers.Profile
+✔ [7/20] Built Rulers.Penalty
+✔ [8/20] Built Rulers.Fixed
+✔ [9/20] Built Rulers.Coordinates
+✔ [10/20] Built Rulers.Certificates.Q003to032
+✔ [11/20] Built Rulers.Certificates.Q033to047
+✔ [12/20] Built Rulers.Certificates.Q048to060
+✔ [13/20] Built Rulers.Certificates.Q061to070
+✔ [14/20] Built Rulers.Certificates.Q071to078
+✔ [15/20] Built Rulers.Certificates.Q079to085
+✔ [16/20] Built Rulers.Certificates.Q086to091
+✔ [17/20] Built Rulers.Certificates.Q092to096
+✔ [18/20] Built Rulers.Certificates.Q097to101
+ℹ [19/20] Built Rulers
+info: .\.\.\.\Rulers.lean:50:0: 'LMRuler.symmetry_at_greedy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:51:0: 'LMRuler.fixed_word_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:52:0: 'LMRuler.fixed_optima_of_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:53:0: 'LMRuler.symmetric_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:54:0: 'LMRuler.prediction_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:55:0: 'LMRuler.reflection_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:56:0: 'LMRuler.geometric_symmetry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:57:0: 'LMRuler.symmetric_profile_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:58:0: 'LMRuler.coordinate_profile_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:59:0: 'LMRuler.endpoint_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

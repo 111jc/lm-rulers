@@ -1,0 +1,65 @@
+反射对称线性重数标尺的最小直径
+梁家聪 | 本地验证记录 | v1.0
+开始（上海时间） 2026-12-02T01:15:38+08:00
+完成（上海时间） 2026-12-02T01:16:32+08:00
+
+在全新目录中只复制输入源文件后构建，构建前其中没有 .lake 目录。
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+$ lake build
+✔ [2/20] Built Rulers.Theory
+✔ [3/20] Built Rulers.Checker
+✔ [4/20] Built Rulers.Symmetry
+✔ [5/20] Built Rulers.Geometry
+✔ [6/20] Built Rulers.Profile
+✔ [7/20] Built Rulers.Penalty
+✔ [8/20] Built Rulers.Fixed
+✔ [9/20] Built Rulers.Certificates.Q033to047
+✔ [10/20] Built Rulers.Coordinates
+✔ [11/20] Built Rulers.Certificates.Q003to032
+✔ [12/20] Built Rulers.Certificates.Q048to060
+✔ [13/20] Built Rulers.Certificates.Q061to070
+✔ [14/20] Built Rulers.Certificates.Q071to078
+✔ [15/20] Built Rulers.Certificates.Q079to085
+✔ [16/20] Built Rulers.Certificates.Q086to091
+✔ [17/20] Built Rulers.Certificates.Q092to096
+✔ [18/20] Built Rulers.Certificates.Q097to101
+ℹ [19/20] Built Rulers
+info: .\.\.\.\Rulers.lean:50:0: 'LMRuler.symmetry_at_greedy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:51:0: 'LMRuler.fixed_word_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:52:0: 'LMRuler.fixed_optima_of_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:53:0: 'LMRuler.symmetric_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:54:0: 'LMRuler.prediction_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:55:0: 'LMRuler.reflection_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:56:0: 'LMRuler.geometric_symmetry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:57:0: 'LMRuler.symmetric_profile_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:58:0: 'LMRuler.coordinate_profile_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Rulers.lean:59:0: 'LMRuler.endpoint_5002' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+Exit code 0
+
+扫描 18 个 Lean 源文件，未发现占位证明、额外公理声明、unsafe 或 native_decide。
+
+$ python check.py
+99 half-words, 198 symmetric rulers, 5002 consecutive exact values.
+S(1) = 0
+S(2) = 2
+S(3) = 6
+S(4) = 8
+S(5) = 14
+S(6) = 16
+S(7) = 24
+S(10) = 36
+S(100) = 1066
+S(1000) = 31236
+S(5001) = 340850
+S(5002) = 340852
+Exit code 0
+
+$ python check.py --marks 10
+0 5 10 13 17 19 23 26 31 36
+Exit code 0
+
+C++17 搜索从固定随机种子重新运行，99 行候选逐项等于 Lean 中的规范证书。
+diameters.txt  SHA-256  d8928e317ed6726f853436809aeb3e7a2754cb7f4d1aef4c216d05191351ea90
+这些是本地复验信息，公共版本号和公开日期由存档平台另行生成。

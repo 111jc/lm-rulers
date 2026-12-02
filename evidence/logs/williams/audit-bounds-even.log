@@ -1,0 +1,4 @@
+Replaying even bounds
+even: all 1,576 band upper bounds and margins verified
+even: all three lines verified; last positive crossing (0 = none) [0, 1, 2]
+even: literal counts near the three lines at h=237 [630, 868, 160, 707, 709, 161, 344, 743, 348]

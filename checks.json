@@ -1,0 +1,7 @@
+[
+  {"args":["lake","build"]},
+  {"args":["lake","env","lean","--trust=0","-DwarningAsError=true","Rulers.lean"]},
+  {"args":["lake","env","lean","--trust=0","-DwarningAsError=true","../evidence/Audit.lean"]},
+  {"args":["python","check.py"]},
+  {"args":["python","../evidence/recheck.py","../evidence/LMRulers-v1.0.zip"]}
+]

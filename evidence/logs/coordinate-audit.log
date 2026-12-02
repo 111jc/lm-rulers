@@ -1,0 +1,36 @@
+Full witnesses: 198. Inclusive windows: 5198. Sizes: 1..5002. Histogram updates over all full witnesses: 512838419.
+Table row n=7 L=20 S=24 extra=4
+Table row n=100 L=1030 S=1066 extra=36
+Table row n=1000 L=30774 S=31236 extra=462
+Table row n=5001 L=338350 S=340850 extra=2500
+Table row n=5002 L=338451 S=340852 extra=2401
+Unrestricted exhaustive search by increasing coordinate diameter:
+1 0 optima=1 reflection_fixed=1
+2 2 optima=1 reflection_fixed=1
+3 5 optima=2 reflection_fixed=0
+4 8 optima=3 reflection_fixed=1
+5 12 optima=12 reflection_fixed=0
+6 16 optima=30 reflection_fixed=2
+7 20 optima=60 reflection_fixed=0
+8 25 optima=420 reflection_fixed=0
+9 30 optima=1680 reflection_fixed=0
+10 35 optima=4900 reflection_fixed=0
+11 40 optima=7840 reflection_fixed=0
+Symmetric exhaustive search by increasing coordinate diameter:
+1 0 optima=1 reflection_fixed=1
+2 2 optima=1 reflection_fixed=1
+3 6 optima=1 reflection_fixed=1
+4 8 optima=1 reflection_fixed=1
+5 14 optima=2 reflection_fixed=2
+6 16 optima=2 reflection_fixed=2
+7 24 optima=6 reflection_fixed=6
+8 26 optima=6 reflection_fixed=6
+9 34 optima=12 reflection_fixed=12
+10 36 optima=9 reflection_fixed=9
+11 46 optima=60 reflection_fixed=60
+12 48 optima=48 reflection_fixed=48
+13 58 optima=180 reflection_fixed=180
+14 60 optima=120 reflection_fixed=120
+15 72 optima=1260 reflection_fixed=1260
+16 74 optima=898 reflection_fixed=898
+All tests passed.
