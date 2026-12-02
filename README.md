@@ -1,5 +1,7 @@
 # 反射对称线性重数标尺的最小直径
 
+复现包 v1.0.0 已在 Zenodo 归档，版本 DOI 为 `10.5281/zenodo.24741904`。[Zenodo 归档](https://doi.org/10.5281/zenodo.24741904) · [GitHub Release](https://github.com/111jc/lm-rulers/releases/tag/v1.0.0)
+
 [中文阅读稿](paper/zh.pdf) · [本次运行日志](review/run.log)
 
 给出全规模对称下界，证明 1 至 5,002 个刻度时下界都可达到，S(5002) = 340852。
